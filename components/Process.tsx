@@ -63,7 +63,7 @@ export default function Process() {
         y: 16,
         duration: 0.6,
         ease: 'power3.out',
-        scrollTrigger: { trigger: '.process', start: 'top 78%', lazy: true },
+        scrollTrigger: { trigger: '.process', start: 'top 78%', fastScrollEnd: true },
       });
       gsap.from('.process .section-title', {
         y: 40,
@@ -72,7 +72,7 @@ export default function Process() {
         duration: 0.9,
         ease: 'expo.out',
         clearProps: 'filter',
-        scrollTrigger: { trigger: '.process', start: 'top 78%', lazy: true },
+        scrollTrigger: { trigger: '.process', start: 'top 78%', fastScrollEnd: true },
       });
       gsap.from('.process .section-subtitle', {
         y: 20,
@@ -80,7 +80,7 @@ export default function Process() {
         duration: 0.7,
         delay: 0.12,
         ease: 'power3.out',
-        scrollTrigger: { trigger: '.process', start: 'top 78%', lazy: true },
+        scrollTrigger: { trigger: '.process', start: 'top 78%', fastScrollEnd: true },
       });
 
       // Steps: envelope-style reveals — each card scales from 0.92→1 and slides
@@ -101,7 +101,7 @@ export default function Process() {
           scrollTrigger: {
             trigger: '.process-timeline',
             start: 'top 82%',
-            lazy: true,
+            fastScrollEnd: true,
           },
           delay: i * 0.12,
         });
@@ -118,7 +118,7 @@ export default function Process() {
             scrollTrigger: {
               trigger: '.process-timeline',
               start: 'top 82%',
-              lazy: true,
+              fastScrollEnd: true,
             },
             delay: i * 0.12 + 0.15, // staggered 0.15s after card slides in
           });
@@ -136,7 +136,7 @@ export default function Process() {
             scrollTrigger: {
               trigger: '.process-timeline',
               start: 'top 82%',
-              lazy: true,
+              fastScrollEnd: true,
             },
             delay: i * 0.12 + 0.3,
           });
@@ -154,7 +154,7 @@ export default function Process() {
             scrollTrigger: {
               trigger: '.process-timeline',
               start: 'top 82%',
-              lazy: true,
+              fastScrollEnd: true,
             },
             delay: i * 0.12 + 0.42,
           });
@@ -173,7 +173,7 @@ export default function Process() {
             scrollTrigger: {
               trigger: '.process-timeline',
               start: 'top 82%',
-              lazy: true,
+              fastScrollEnd: true,
             },
             delay: i * 0.12 + 0.35,
           });
@@ -192,7 +192,7 @@ export default function Process() {
           scrollTrigger: {
             trigger: '.process-timeline',
             start: 'top 80%',
-            lazy: true,
+            fastScrollEnd: true,
           },
           delay: i * 0.15 + 0.3, // fires after each step animates in
         });

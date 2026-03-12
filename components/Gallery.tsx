@@ -53,7 +53,7 @@ export default function Gallery() {
         x: -16,
         duration: 0.6,
         ease: 'power3.out',
-        scrollTrigger: { trigger: '.gallery', start: 'top 78%', lazy: true },
+        scrollTrigger: { trigger: '.gallery', start: 'top 78%', fastScrollEnd: true },
       });
       gsap.from('.gallery .section-title', {
         y: 44,
@@ -62,7 +62,7 @@ export default function Gallery() {
         duration: 1.0,
         ease: 'expo.out',
         clearProps: 'filter',
-        scrollTrigger: { trigger: '.gallery', start: 'top 78%', lazy: true },
+        scrollTrigger: { trigger: '.gallery', start: 'top 78%', fastScrollEnd: true },
       });
 
       if (prefersReducedMotion) {
@@ -156,7 +156,7 @@ export default function Gallery() {
         scrollTrigger: {
           trigger: '.gallery-cta',
           start: 'top 90%',
-          lazy: true,
+          fastScrollEnd: true,
         },
       });
     }, sectionRef);

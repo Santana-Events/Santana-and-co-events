@@ -39,7 +39,7 @@ export default function SectionDivider() {
           start: 'top 92%',
           end: 'bottom 40%',
           scrub: 0.8,
-          lazy: true,
+          fastScrollEnd: true,
         },
       });
 

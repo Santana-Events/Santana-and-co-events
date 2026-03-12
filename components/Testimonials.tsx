@@ -168,7 +168,7 @@ export default function Testimonials() {
         y: 16,
         duration: 0.6,
         ease: 'power3.out',
-        scrollTrigger: { trigger: '.testimonials', start: 'top 78%', lazy: true },
+        scrollTrigger: { trigger: '.testimonials', start: 'top 78%', fastScrollEnd: true },
       });
       gsap.from('.testimonials .section-title', {
         y: 44,
@@ -177,7 +177,7 @@ export default function Testimonials() {
         duration: 1.0,
         ease: 'expo.out',
         clearProps: 'filter',
-        scrollTrigger: { trigger: '.testimonials', start: 'top 78%', lazy: true },
+        scrollTrigger: { trigger: '.testimonials', start: 'top 78%', fastScrollEnd: true },
       });
 
       // Carousel enters with a gentle scale-up (feels like it's being presented)
@@ -188,7 +188,7 @@ export default function Testimonials() {
         duration: 1.1,
         ease: 'expo.out',
         clearProps: 'scale',
-        scrollTrigger: { trigger: '.testimonials-carousel', start: 'top 87%', lazy: true },
+        scrollTrigger: { trigger: '.testimonials-carousel', start: 'top 87%', fastScrollEnd: true },
       });
 
       // Quote mark: floats in with scale + rotation — feels like it's being stamped
@@ -199,7 +199,7 @@ export default function Testimonials() {
         duration: 0.8,
         ease: 'back.out(2)',
         clearProps: 'rotation,scale',
-        scrollTrigger: { trigger: '.testimonials-carousel', start: 'top 87%', lazy: true },
+        scrollTrigger: { trigger: '.testimonials-carousel', start: 'top 87%', fastScrollEnd: true },
         delay: 0.3,
       });
 

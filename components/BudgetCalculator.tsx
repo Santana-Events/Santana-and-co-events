@@ -79,7 +79,7 @@ export default function BudgetCalculator() {
         scrollTrigger: {
           trigger: '.calculator',
           start: 'top 75%',
-          lazy: true,
+          fastScrollEnd: true,
         },
       });
 
@@ -91,7 +91,7 @@ export default function BudgetCalculator() {
         scrollTrigger: {
           trigger: '.calculator',
           start: 'top 70%',
-          lazy: true,
+          fastScrollEnd: true,
         },
       });
     }, sectionRef);

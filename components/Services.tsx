@@ -64,7 +64,7 @@ export default function Services() {
         x: -20,
         duration: 0.7,
         ease: 'power3.out',
-        scrollTrigger: { trigger: '.services', start: 'top 75%', lazy: true },
+        scrollTrigger: { trigger: '.services', start: 'top 75%', fastScrollEnd: true },
       });
       gsap.from('.services .section-title', {
         y: 50,
@@ -73,7 +73,7 @@ export default function Services() {
         duration: 0.9,
         ease: 'expo.out',
         clearProps: 'filter',
-        scrollTrigger: { trigger: '.services', start: 'top 75%', lazy: true },
+        scrollTrigger: { trigger: '.services', start: 'top 75%', fastScrollEnd: true },
       });
       gsap.from('.services .section-subtitle', {
         y: 24,
@@ -81,7 +81,7 @@ export default function Services() {
         duration: 0.7,
         delay: 0.15,
         ease: 'power3.out',
-        scrollTrigger: { trigger: '.services', start: 'top 75%', lazy: true },
+        scrollTrigger: { trigger: '.services', start: 'top 75%', fastScrollEnd: true },
       });
 
       if (prefersReducedMotion) return;

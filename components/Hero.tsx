@@ -117,7 +117,7 @@ export default function Hero() {
           start: 'top top',
           end: 'bottom top',
           scrub: 1,
-          lazy: true,
+          fastScrollEnd: true,
         },
       });
 

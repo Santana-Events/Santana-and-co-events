@@ -61,7 +61,7 @@ export default function Contact() {
           delay: i * 0.09,
           ease: 'expo.out',
           clearProps: 'filter',
-          scrollTrigger: { trigger: '.contact', start: 'top 72%', lazy: true },
+          scrollTrigger: { trigger: '.contact', start: 'top 72%', fastScrollEnd: true },
         });
       });
 
@@ -72,7 +72,7 @@ export default function Contact() {
         duration: 1.1,
         ease: 'expo.out',
         clearProps: 'clipPath',
-        scrollTrigger: { trigger: '.contact', start: 'top 72%', lazy: true },
+        scrollTrigger: { trigger: '.contact', start: 'top 72%', fastScrollEnd: true },
       });
 
       // Form fields: stagger reveal after form container wipes in
@@ -83,7 +83,7 @@ export default function Contact() {
         ease: 'power3.out',
         stagger: 0.06,
         delay: 0.4,
-        scrollTrigger: { trigger: '.contact-form', start: 'top 80%', lazy: true },
+        scrollTrigger: { trigger: '.contact-form', start: 'top 80%', fastScrollEnd: true },
       });
 
       // Submit button: scale-spring in
@@ -94,7 +94,7 @@ export default function Contact() {
         ease: 'back.out(2)',
         clearProps: 'scale',
         delay: 0.85,
-        scrollTrigger: { trigger: '.contact-form', start: 'top 80%', lazy: true },
+        scrollTrigger: { trigger: '.contact-form', start: 'top 80%', fastScrollEnd: true },
       });
 
       // Background parallax — scrub keeps it compositor-friendly
@@ -105,7 +105,7 @@ export default function Contact() {
           start: 'top bottom',
           end: 'bottom top',
           scrub: 1,
-          lazy: true,
+          fastScrollEnd: true,
         },
       });
     }, sectionRef);

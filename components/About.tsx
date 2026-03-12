@@ -56,7 +56,7 @@ export default function About() {
         scrollTrigger: {
           trigger: '.about',
           start: 'top 72%',
-          lazy: true,
+          fastScrollEnd: true,
         },
         clearProps: 'clipPath',
       });
@@ -69,7 +69,7 @@ export default function About() {
         scrollTrigger: {
           trigger: '.about',
           start: 'top 72%',
-          lazy: true,
+          fastScrollEnd: true,
         },
         clearProps: 'scale',
       });
@@ -84,7 +84,7 @@ export default function About() {
         scrollTrigger: {
           trigger: '.about',
           start: 'top 72%',
-          lazy: true,
+          fastScrollEnd: true,
         },
       });
 
@@ -100,7 +100,7 @@ export default function About() {
         scrollTrigger: {
           trigger: '.about',
           start: 'top 70%',
-          lazy: true,
+          fastScrollEnd: true,
         },
         clearProps: 'scale',
       });
@@ -115,7 +115,7 @@ export default function About() {
         scrollTrigger: {
           trigger: '.about',
           start: 'top 70%',
-          lazy: true,
+          fastScrollEnd: true,
         },
         clearProps: 'scale',
       });
@@ -145,7 +145,7 @@ export default function About() {
           scrollTrigger: {
             trigger: '.about-content',
             start: 'top 80%',
-            lazy: true,
+            fastScrollEnd: true,
           },
         });
       });
@@ -165,7 +165,7 @@ export default function About() {
           scrollTrigger: {
             trigger: '.about-values',
             start: 'top 85%',
-            lazy: true,
+            fastScrollEnd: true,
           },
         });
       });

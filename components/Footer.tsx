@@ -62,7 +62,7 @@ export default function Footer() {
         duration: 1.8,
         ease: 'power2.out',
         stagger: 0.15,
-        scrollTrigger: { trigger: '.footer', start: 'top 90%', once: true, lazy: true },
+        scrollTrigger: { trigger: '.footer', start: 'top 90%', once: true, fastScrollEnd: true },
       });
       gsap.from('.flourish-accent', {
         strokeDashoffset: 80,
@@ -70,7 +70,7 @@ export default function Footer() {
         delay: 0.6,
         ease: 'power2.out',
         stagger: 0.1,
-        scrollTrigger: { trigger: '.footer', start: 'top 90%', once: true, lazy: true },
+        scrollTrigger: { trigger: '.footer', start: 'top 90%', once: true, fastScrollEnd: true },
       });
 
       // Brand column: wipes up from bottom with blur
@@ -81,7 +81,7 @@ export default function Footer() {
         duration: 0.9,
         ease: 'expo.out',
         clearProps: 'filter',
-        scrollTrigger: { trigger: '.footer', start: 'top 88%', lazy: true },
+        scrollTrigger: { trigger: '.footer', start: 'top 88%', fastScrollEnd: true },
       });
 
       // Nav columns: each slides in with progressive delay — creates a wave
@@ -92,7 +92,7 @@ export default function Footer() {
           opacity: 0,
           duration: 0.75,
           ease: 'expo.out',
-          scrollTrigger: { trigger: '.footer', start: 'top 88%', lazy: true },
+          scrollTrigger: { trigger: '.footer', start: 'top 88%', fastScrollEnd: true },
           delay: 0.1 + i * 0.1,
         });
       });
@@ -105,7 +105,7 @@ export default function Footer() {
         ease: 'power3.out',
         stagger: 0.03,
         delay: 0.3,
-        scrollTrigger: { trigger: '.footer-nav', start: 'top 90%', lazy: true },
+        scrollTrigger: { trigger: '.footer-nav', start: 'top 90%', fastScrollEnd: true },
       });
 
       // Social icons: scale-pop in with spring
@@ -118,7 +118,7 @@ export default function Footer() {
           duration: 0.5,
           ease: 'back.out(2.5)',
           clearProps: 'rotation,scale',
-          scrollTrigger: { trigger: '.footer', start: 'top 88%', lazy: true },
+          scrollTrigger: { trigger: '.footer', start: 'top 88%', fastScrollEnd: true },
           delay: 0.4 + i * 0.08,
         });
       });
@@ -130,7 +130,7 @@ export default function Footer() {
         duration: 0.55,
         ease: 'power3.out',
         stagger: 0.1,
-        scrollTrigger: { trigger: '.footer-bottom', start: 'top 95%', lazy: true },
+        scrollTrigger: { trigger: '.footer-bottom', start: 'top 95%', fastScrollEnd: true },
       });
 
       // Divider line between footer-top and footer-bottom: scaleX draw
@@ -138,7 +138,7 @@ export default function Footer() {
         scaleX: 0,
         duration: 1.2,
         ease: 'expo.out',
-        scrollTrigger: { trigger: '.footer-bottom', start: 'top 95%', lazy: true },
+        scrollTrigger: { trigger: '.footer-bottom', start: 'top 95%', fastScrollEnd: true },
       });
     }, footerRef);
 

@@ -107,7 +107,7 @@ export default function FAQ() {
         ease: 'expo.out',
         stagger: 0.1,
         clearProps: 'filter',
-        scrollTrigger: { trigger: '.faq', start: 'top 75%', lazy: true },
+        scrollTrigger: { trigger: '.faq', start: 'top 75%', fastScrollEnd: true },
       });
 
       // FAQ items: alternating x-offsets (odd from left, even from right).
@@ -120,7 +120,7 @@ export default function FAQ() {
           duration: 0.6,
           ease: 'power3.out',
           clearProps: 'all',
-          scrollTrigger: { trigger: '.faq-list', start: 'top 80%', lazy: true },
+          scrollTrigger: { trigger: '.faq-list', start: 'top 80%', fastScrollEnd: true },
           delay: i * 0.07,
         });
       });
@@ -135,7 +135,7 @@ export default function FAQ() {
           duration: 0.5,
           ease: 'back.out(3)',
           clearProps: 'all',
-          scrollTrigger: { trigger: '.faq-list', start: 'top 80%', lazy: true },
+          scrollTrigger: { trigger: '.faq-list', start: 'top 80%', fastScrollEnd: true },
           delay: 0.3 + i * 0.06,
         });
       });
